@@ -1,0 +1,30 @@
+{
+  "config": {
+    "chainId": 170392,
+    "homesteadBlock": 0,
+    "eip150Block": 0,
+    "eip155Block": 0,
+    "eip158Block": 0,
+    "byzantiumBlock": 0,
+    "constantinopleBlock": 0,
+    "petersburgBlock": 0,
+    "istanbulBlock": 0,
+    "berlinBlock": 0,
+    "londonBlock": 0,
+    "arrowGlacierBlock": 0,
+    "grayGlacierBlock": 0
+  },
+  "alloc": {
+    "0xC81bf15AE814a68c5A200F1E4Fa369014d68c4Be": {
+      "balance": "100000000000000000000000" 
+    }
+  },
+  "coinbase": "0x0000000000000000000000000000000000000000",
+  "difficulty": "0x20000",
+  "gasLimit": "0x2fefd8",
+  "nonce": "0x0000000000000042",
+  "timestamp": "0x00",
+  "extraData": "",
+  "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+}

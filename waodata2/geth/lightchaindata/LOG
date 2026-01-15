@@ -1,0 +1,12 @@
+=============== Jan 15, 2026 (+07) ===============
+05:05:27.052686 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+05:05:27.063689 version@stat F·[] S·0B[] Sc·[]
+05:05:27.063780 db@open opening
+05:05:27.063925 journal@recovery F·1
+05:05:27.064530 journal@recovery recovering @2
+05:05:27.067112 journal@drop journal-2 S·1KiB "invalid chunk type 0x5"
+05:05:27.068135 version@stat F·[] S·0B[] Sc·[]
+05:05:27.292506 db@janitor F·2 G·0
+05:05:27.292577 db@open done T·228.785615ms
+05:05:27.568101 db@close closing
+05:05:27.568360 db@close done T·253.188µs

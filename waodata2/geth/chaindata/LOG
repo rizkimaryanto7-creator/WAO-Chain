@@ -1,0 +1,62 @@
+=============== Jan 15, 2026 (+07) ===============
+05:05:26.611070 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+05:05:26.618897 manifest error: leveldb: manifest corrupted (field 'comparer'): short read [file=MANIFEST-000015] (skipped)
+05:05:26.618916 manifest error: leveldb: manifest corrupted (field 'comparer'): short read [file=MANIFEST-000015] (skipped)
+=============== Jan 15, 2026 (+07) ===============
+05:05:26.619212 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+05:05:26.619335 table@recovery F·2
+05:05:26.619342 table@recovery recovering @12
+05:05:26.619690 table@recovery unrecoverable @12 Ck·0 Cb·0 S·1711
+05:05:26.619702 table@recovery recovering @13
+05:05:26.620003 table@recovery unrecoverable @13 Ck·0 Cb·0 S·954
+05:05:26.620019 table@recovery recovered F·2 N·0 Gk·0 Ck·0 Q·0
+05:05:26.848319 version@stat F·[] S·0B[] Sc·[]
+05:05:26.904675 db@open opening
+05:05:26.904848 journal@recovery F·1
+05:05:26.911041 journal@recovery recovering @14
+05:05:26.927444 journal@drop journal-14 S·120B "invalid chunk type 0x5"
+05:05:26.927761 version@stat F·[] S·0B[] Sc·[]
+05:05:26.986108 db@janitor F·6 G·3
+05:05:26.986139 db@janitor removing table-13
+05:05:26.986245 remove 000013.ldb: remove /home/rizki170392/go-ethereum/go-ethereum/waodata2/geth/chaindata/000013.ldb: no such file or directory (old name)
+05:05:26.986252 db@janitor removing table-12
+05:05:26.986306 remove 000012.ldb: remove /home/rizki170392/go-ethereum/go-ethereum/waodata2/geth/chaindata/000012.ldb: no such file or directory (old name)
+05:05:26.986310 db@janitor removing manifest-10
+05:05:26.986415 db@open done T·81.700867ms
+05:05:27.051415 db@close closing
+05:05:27.051568 db@close done T·149.664µs
+=============== Jan 15, 2026 (+07) ===============
+05:05:49.510675 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+05:05:49.511072 version@stat F·[] S·0B[] Sc·[]
+05:05:49.511244 db@open opening
+05:05:49.511423 journal@recovery F·1
+05:05:49.512531 journal@recovery recovering @15
+05:05:49.570004 memdb@flush created L0@16 N·13 S·944B "\x02\x8f\x19..v\xf2a,v2":"sec..\x83\nN,v1"
+05:05:49.571078 version@stat F·[1] S·944B[944B] Sc·[0.25]
+05:05:49.860711 db@janitor F·4 G·1
+05:05:49.860755 db@janitor removing manifest-15
+05:05:49.860863 db@open done T·349.604257ms
+05:14:38.289133 db@close closing
+05:14:38.305739 db@close done T·16.594868ms
+=============== Jan 15, 2026 (+07) ===============
+05:14:57.999376 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+05:14:58.022243 version@stat F·[1] S·944B[944B] Sc·[0.25]
+05:14:58.022360 db@open opening
+05:14:58.022579 journal@recovery F·1
+05:14:58.023472 journal@recovery recovering @17
+05:14:58.104673 memdb@flush created L0@19 N·13 S·695B "Dat..ion,v16":"unc..own,v23"
+05:14:58.248087 version@stat F·[2] S·1KiB[1KiB] Sc·[0.50]
+05:14:58.557268 db@janitor F·4 G·0
+05:14:58.557354 db@open done T·534.949863ms
+05:49:05.758012 db@close closing
+05:49:05.798625 db@close done T·40.926555ms
+=============== Jan 15, 2026 (+07) ===============
+05:49:16.361466 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+05:49:16.402546 version@stat F·[2] S·1KiB[1KiB] Sc·[0.50]
+05:49:16.402820 db@open opening
+05:49:16.403030 journal@recovery F·1
+05:49:16.403941 journal@recovery recovering @20
+05:49:16.519519 memdb@flush created L0@22 N·3345 S·178KiB "H\x00)..\xb6k\x12,v2127":"\xff;\r..\xd5\x0e\xc7,v3372"
+05:49:16.532918 version@stat F·[3] S·179KiB[179KiB] Sc·[0.75]
+05:49:16.823817 db@janitor F·5 G·0
+05:49:16.823912 db@open done T·421.03958ms
